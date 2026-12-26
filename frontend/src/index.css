@@ -1,0 +1,34 @@
+@import "tailwindcss";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/inter/700.css";
+
+@theme {
+  --color-primary: #6d0ddc;
+  --color-primary-dark: #4c00b0;
+  --color-lavender: #ede5fa;
+  --color-offer: #e0f8e5;
+  --color-success: #16a34a;
+  --color-background: #f8f7fc;
+  --color-heading: #100b2b;
+  --color-muted: #6b7280;
+  --color-border: #ded9e8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: "Inter", sans-serif;
+  background-color: #f8f7fc;
+  color: #100b2b;
+}
+
+button {
+  cursor: pointer;
+}
